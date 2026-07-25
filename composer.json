@@ -1,0 +1,14 @@
+{
+    "name": "muhammadzain-byte/docuroute",
+    "description": "A PHP and SQLite prototype for document routing, approval, and dispatch tracking.",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

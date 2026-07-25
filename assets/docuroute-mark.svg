@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title description">
+  <title id="title">DocuRoute</title>
+  <desc id="description">Document with a routed path</desc>
+  <rect width="64" height="64" rx="16" fill="#176B55"/>
+  <path d="M20 14h18l10 10v26H20z" fill="#FFF"/>
+  <path d="M38 14v11h10" fill="none" stroke="#B8E4D4" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M27 39h7c3.5 0 3.5-7 7-7h6" fill="none" stroke="#176B55" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="27" cy="39" r="3" fill="#176B55"/>
+  <circle cx="47" cy="32" r="3" fill="#176B55"/>
+</svg>
